@@ -1,0 +1,10 @@
+### Crear publicación (sin imagen)
+POST http://localhost:5000/api/publicaciones
+Authorization: Bearer TU_TOKEN_AQUI
+Content-Type: application/x-www-form-urlencoded
+
+tipopublicacion=vendo
+negocioid=1
+items[0][titulo]=Zapatos deportivos
+items[0][descripcion]=Talla 42, color negro
+items[0][precio]=2000
